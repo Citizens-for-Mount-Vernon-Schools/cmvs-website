@@ -182,8 +182,8 @@ h3 { font-size: 1.1rem; font-weight: 800; margin: 0 0 .25rem; }
 .vote-badge { background: var(--yellow); color: var(--black); }
 .hero .button.dark { background: var(--green); border-color: var(--green); color: var(--white); }
 .hero .button.light { background: var(--white); color: var(--green); border-color: var(--green); }
-.hero-art { opacity: 1; }
-.hero-art img { display: block; width: 100%; margin-bottom: 0; }
+.hero-art { opacity: .55; }
+.hero-art img { display: block; width: 100%; margin-bottom: -4px; }
 @media (max-width: 760px) {
   .hero-inner { grid-template-columns: 1fr; }
   .hero-copy { padding-bottom: 8px; }
