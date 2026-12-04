@@ -250,3 +250,5 @@ h3 { font-size: 1.1rem; font-weight: 800; margin: 0 0 .25rem; }
 /* Designer gray (#7d7e81): the second button in a pair is solid gray */
 .button.light, .hero .button.light, .button.outline { background: #7d7e81; border-color: #7d7e81; color: var(--white); }
 .button.light:hover, .hero .button.light:hover, .button.outline:hover { background: #6a6b6e; border-color: #6a6b6e; color: var(--white); }
+.one-pager .button.dark { background: #7d7e81; border-color: #7d7e81; color: var(--white); }
+.one-pager .button.dark:hover { background: #6a6b6e; border-color: #6a6b6e; }
