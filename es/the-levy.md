@@ -6,7 +6,7 @@ intro: "La Proposición 1 en la boleta del 9 de febrero de 2027: lo que construy
 
 ## Aprobado por la Junta Escolar
 
-El Comité Asesor de Instalaciones Deportivas al Aire Libre del Distrito Escolar de Mount Vernon estudió nuestras instalaciones y preparó opciones para mejorarlas, y el distrito le pidió su opinión a la comunidad. Después de revisar esas opciones y la opinión de la comunidad, **la Junta Directiva del Distrito Escolar de Mount Vernon aprobó la Resolución n.º 01/26-27 el 21 de octubre de 2026**. Con ella, un impuesto de capital de seis años se presenta a los votantes como la **Proposición 1, Impuesto de capital para mejorar las instalaciones escolares** (*Capital Levy to Improve School Facilities*), en una elección especial el **9 de febrero de 2027**.
+El Comité Asesor de Instalaciones Deportivas al Aire Libre del Distrito Escolar de Mount Vernon estudió nuestras instalaciones y preparó opciones para mejorarlas, y el distrito le pidió su opinión a la comunidad. Después de revisar esas opciones y la opinión de la comunidad, **la Junta Directiva del Distrito Escolar de Mount Vernon aprobó la Resolución n.º 01/26-27 el 21 de octubre de 2026**. Con ella, un impuesto para mejoras de instalaciones (*capital levy*) de seis años se presenta a los votantes como la **Proposición 1, Impuesto para mejorar las instalaciones escolares** (*Capital Levy to Improve School Facilities*), en una elección especial el **9 de febrero de 2027**.
 
 La Junta determinó que estas mejoras son necesarias para dar más seguridad a los estudiantes, al personal y a la comunidad, ampliar las oportunidades de deportes y actividades estudiantiles, mejorar la accesibilidad para todos y aumentar el uso comunitario de las instalaciones del distrito.
 
