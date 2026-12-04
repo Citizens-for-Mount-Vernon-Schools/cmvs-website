@@ -10,7 +10,7 @@
   --border: #d3e3d8;
   --green: #076735;       /* Designer: background / graphic green */
   --green-dark: #0f4420;  /* Designer: background / headline green */
-  --green-soft: #e9f2ec;
+  --green-soft: #e4e5e6;   /* Designer background color */
   --radius: 8px;
   --max: 1120px;
   --head: "Montserrat", "Arial Black", system-ui, sans-serif;
@@ -182,7 +182,7 @@ h3 { font-size: 1.1rem; font-weight: 800; margin: 0 0 .25rem; }
 .vote-badge { background: var(--yellow); color: var(--black); }
 .hero .button.dark { background: var(--green); border-color: var(--green); color: var(--white); }
 .hero .button.light { background: var(--white); color: var(--green); border-color: var(--green); }
-.hero-art { opacity: .55; }
+.hero-art { opacity: .9; }
 .hero-art img { display: block; width: 100%; margin-bottom: -4px; }
 @media (max-width: 760px) {
   .hero-inner { grid-template-columns: 1fr; }
