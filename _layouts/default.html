@@ -34,14 +34,19 @@
     <div class="wrap"><a href="{% include link.html url=s.announcement_link %}">{{ announcement }} <span aria-hidden="true">→</span></a></div>
   </div>
   {% endif %}
+  <div class="lang-bar">
+    <div class="wrap lang-bar-inner" role="group" aria-label="Language / Idioma">
+      <a href="{{ en_url | relative_url }}" lang="en" hreflang="en"{% if lang == "en" %} aria-current="true"{% endif %}>English</a>
+      <span aria-hidden="true">|</span>
+      <a href="{{ es_url | relative_url }}" lang="es" hreflang="es"{% if lang == "es" %} aria-current="true"{% endif %}>Español</a>
+    </div>
+  </div>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="{{ base | append: '/' | relative_url }}">
         {% if s.logo and s.logo != "" %}<img src="{{ s.logo | relative_url }}" alt="" class="brand-logo">{% else %}<img src="{{ '/assets/images/check-yellow.svg' | relative_url }}" alt="" class="brand-check">{% endif %}
         <span class="brand-text"><span class="brand-yes">{{ t.brand_yes }}</span><span class="brand-name">{{ s.name }}</span></span>
       </a>
-      {% if lang == "es" %}{% assign other_url = en_url %}{% assign other_lang = "en" %}{% else %}{% assign other_url = es_url %}{% assign other_lang = "es" %}{% endif %}
-      <a class="lang-switch" href="{{ other_url | relative_url }}" lang="{{ other_lang }}" hreflang="{{ other_lang }}">{{ t.other_lang_label }}</a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">{{ t.menu }}</button>
       <nav id="site-nav" class="site-nav" aria-label="{{ t.main_nav }}">
         {% for item in site.data.navigation %}

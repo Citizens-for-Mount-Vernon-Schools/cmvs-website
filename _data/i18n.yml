@@ -2,8 +2,6 @@
 # Page text itself lives in the page files: English at the top level, Spanish in the es/ folder.
 en:
   html_lang: en
-  other_lang_label: Español
-  other_lang_name: Spanish
   brand_yes: "YES! Schools"
   skip: Skip to content
   menu: Menu
@@ -37,8 +35,6 @@ en:
   cost_dog_alt: "The Mount Vernon Bulldog holding a flag: Vote Yes Feb. 9th"
 es:
   html_lang: es
-  other_lang_label: English
-  other_lang_name: English
   brand_yes: "YES! Schools"
   skip: Saltar al contenido
   menu: Menú
