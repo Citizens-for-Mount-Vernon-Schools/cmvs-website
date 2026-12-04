@@ -236,10 +236,8 @@ h3 { font-size: 1.1rem; font-weight: 800; margin: 0 0 .25rem; }
 .cost-dog { position: absolute; right: -6px; bottom: calc(100% - 4px); width: 185px; height: auto; }
 @media (max-width: 860px) { .home-grid aside { margin-top: 170px; } .cost-card { margin-top: 0; } .cost-dog { right: 8px; } }
 
-/* Designer gray (#7d7e81): card outlines and the lines framing the page */
+/* Designer gray (#7d7e81): card outlines */
 .build { outline-color: #7d7e81; }
 .card, .one-pager { border-color: #7d7e81; border-top-color: var(--yellow); }
 .hero .button.light { border-color: #7d7e81; }
 .event-mini li { border-bottom-color: #e4e5e6; }
-.hero, .page-head { box-shadow: 0 5px 0 #7d7e81; margin-bottom: 5px; }
-.vote-band { box-shadow: 0 -5px 0 #7d7e81; margin-top: 5px; }
