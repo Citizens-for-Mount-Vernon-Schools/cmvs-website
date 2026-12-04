@@ -1,0 +1,20 @@
+{%- comment -%}Shows a date in the page's language. format: long, short, month or day.{%- endcomment -%}
+{%- assign d = include.date -%}
+{%- if lang == "es" -%}
+  {%- assign mi = d | date: "%-m" | minus: 1 -%}
+  {%- assign wi = d | date: "%w" | plus: 0 -%}
+  {%- assign dn = d | date: "%-d" -%}
+  {%- case include.format -%}
+    {%- when "long" -%}{{ t.days[wi] | capitalize }} {{ dn }} de {{ t.months[mi] }} de {{ d | date: "%Y" }}
+    {%- when "short" -%}{{ dn }} {{ t.months_short[mi] }}
+    {%- when "month" -%}{{ t.months_short[mi] }}
+    {%- else -%}{{ dn }}
+  {%- endcase -%}
+{%- else -%}
+  {%- case include.format -%}
+    {%- when "long" -%}{{ d | date: "%A, %B %-d, %Y" }}
+    {%- when "short" -%}{{ d | date: "%b %-d" }}
+    {%- when "month" -%}{{ d | date: "%b" }}
+    {%- else -%}{{ d | date: "%-d" }}
+  {%- endcase -%}
+{%- endif -%}

@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+{%- include lang.html -%}
 <section class="hero">
   <div class="wrap hero-inner">
     <div class="hero-copy">
@@ -14,7 +15,7 @@ layout: default
       </div>
     </div>
     <div class="hero-art">
-      <img src="{{ '/assets/images/vote-for-our-kids-green.png' | relative_url }}" alt="Hand-drawn smiling kid with arms raised: Vote For Our Kids" width="410" height="515">
+      <img src="{{ '/assets/images/vote-for-our-kids-green.png' | relative_url }}" alt="{{ t.hero_alt }}" width="410" height="515">
     </div>
   </div>
 </section>
@@ -46,25 +47,26 @@ layout: default
   <aside>
     {% if page.cost_figure %}
     <div class="cost-card">
-      <img class="cost-dog" src="{{ '/assets/images/bulldog-cropped.svg' | relative_url }}" alt="The Mount Vernon Bulldog holding a flag: Vote Yes Feb. 9th" width="310" height="317">
+      <img class="cost-dog" src="{{ '/assets/images/bulldog-cropped.svg' | relative_url }}" alt="{{ t.cost_dog_alt }}" width="310" height="317">
       <p class="cost-label">{{ page.cost_heading }}</p>
       <p class="cost-figure">{{ page.cost_figure }}</p>
       <p>{{ page.cost_text }}</p>
     </div>
     {% endif %}
     <div class="card">
-      <h2>Upcoming events</h2>
+      <h2>{{ t.upcoming_events }}</h2>
       {% assign events = site.events | sort: "date" %}
       <ul class="event-mini" data-events>
         {% for e in events %}
+          {%- include event-text.html e=e -%}
           <li data-date="{{ e.date | date: '%Y-%m-%d' }}">
-            <span class="when">{{ e.date | date: "%b %-d" }}{% if e.time %} · {{ e.time }}{% endif %}</span>
-            <span class="what">{{ e.title }}</span>
+            <span class="when">{% include date.html date=e.date format="short" %}{% if ev_time %} · {{ ev_time }}{% endif %}</span>
+            <span class="what">{{ ev_title }}</span>
           </li>
         {% endfor %}
       </ul>
-      <p class="empty" hidden>No events scheduled right now. Check back soon!</p>
-      <a href="{{ '/events/' | relative_url }}">See all events →</a>
+      <p class="empty" hidden>{{ t.no_events }}</p>
+      <a href="{{ base | append: '/events/' | relative_url }}">{{ t.see_all_events }}</a>
     </div>
   </aside>
 </div>

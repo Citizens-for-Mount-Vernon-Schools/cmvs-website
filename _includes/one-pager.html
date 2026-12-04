@@ -1,14 +1,21 @@
+{%- include lang.html -%}
 {%- assign s = site.data.settings -%}
-{%- if s.one_pager and s.one_pager != "" -%}
+{%- assign op = s.one_pager -%}
+{%- assign op_thumb = '/assets/images/one-pager-thumb.webp' -%}
+{%- if lang == "es" and s.one_pager_es and s.one_pager_es != "" -%}
+  {%- assign op = s.one_pager_es -%}
+  {%- assign op_thumb = '/assets/images/one-pager-thumb-es.webp' -%}
+{%- endif -%}
+{%- if op and op != "" -%}
 <div class="one-pager">
-  <a class="one-pager-thumb" href="{{ s.one_pager | relative_url }}" target="_blank" rel="noopener">
-    <img src="{{ '/assets/images/one-pager-thumb.webp' | relative_url }}" alt="Front page of the Proposition 1 one-pager: Strong teams. Strong community. Strong future." width="510" height="660" loading="lazy">
+  <a class="one-pager-thumb" href="{{ op | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ op_thumb | relative_url }}" alt="{{ t.one_pager_alt }}" width="510" height="660" loading="lazy">
   </a>
   <div class="one-pager-text">
-    <p class="one-pager-label">Print &amp; share</p>
-    <h2>The Prop. 1 one-pager</h2>
-    <p>Everything about the levy on one sheet, front and back. Print it, hand it to a neighbor or post it at work.</p>
-    <a class="button dark" href="{{ s.one_pager | relative_url }}" download>Download PDF</a>
+    <p class="one-pager-label">{{ t.one_pager_label | escape }}</p>
+    <h2>{{ t.one_pager_heading }}</h2>
+    <p>{{ t.one_pager_text }}</p>
+    <a class="button dark" href="{{ op | relative_url }}" download>{{ t.one_pager_button }}</a>
   </div>
 </div>
 {%- endif -%}

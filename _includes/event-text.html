@@ -1,0 +1,11 @@
+{%- comment -%}Picks an event's Spanish text on Spanish pages, falling back to English when a Spanish field is empty.{%- endcomment -%}
+{%- assign ev_title = include.e.title -%}
+{%- assign ev_time = include.e.time -%}
+{%- assign ev_location = include.e.location -%}
+{%- assign ev_body = include.e.content -%}
+{%- if lang == "es" -%}
+  {%- if include.e.title_es and include.e.title_es != "" -%}{%- assign ev_title = include.e.title_es -%}{%- endif -%}
+  {%- if include.e.time_es and include.e.time_es != "" -%}{%- assign ev_time = include.e.time_es -%}{%- endif -%}
+  {%- if include.e.location_es and include.e.location_es != "" -%}{%- assign ev_location = include.e.location_es -%}{%- endif -%}
+  {%- if include.e.body_es and include.e.body_es != "" -%}{%- assign ev_body = include.e.body_es -%}{%- endif -%}
+{%- endif -%}

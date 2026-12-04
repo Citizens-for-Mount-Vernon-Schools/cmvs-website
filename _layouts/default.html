@@ -1,13 +1,24 @@
 {%- assign s = site.data.settings -%}
+{%- include lang.html -%}
+{%- assign tagline = s.tagline -%}{%- assign election_date = s.election_date -%}{%- assign announcement = s.announcement -%}
+{%- if lang == "es" -%}
+  {%- if s.tagline_es and s.tagline_es != "" -%}{%- assign tagline = s.tagline_es -%}{%- endif -%}
+  {%- if s.election_date_es and s.election_date_es != "" -%}{%- assign election_date = s.election_date_es -%}{%- endif -%}
+  {%- if s.announcement_es and s.announcement_es != "" -%}{%- assign announcement = s.announcement_es -%}{%- endif -%}
+{%- endif -%}
 <!doctype html>
-<html lang="en">
+<html lang="{{ t.html_lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title and page.title != "Home" %}{{ page.title }} | {% endif %}{{ s.name }}</title>
-  {%- assign desc = page.intro | default: page.hero_text | default: s.tagline | strip_html | escape -%}
+  <title>{% if page.title and page.title != "Home" and page.title != "Inicio" %}{{ page.title }} | {% endif %}{{ s.name }}</title>
+  {%- assign desc = page.intro | default: page.hero_text | default: tagline | strip_html | escape -%}
   <meta name="description" content="{{ desc }}">
-  <meta property="og:title" content="{% if page.title != 'Home' %}{{ page.title | escape }} | {% endif %}YES! Schools">
+  <meta property="og:title" content="{% if page.title != 'Home' and page.title != 'Inicio' %}{{ page.title | escape }} | {% endif %}YES! Schools">
+  <meta property="og:locale" content="{% if lang == 'es' %}es_US{% else %}en_US{% endif %}">
+  <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
+  <link rel="alternate" hreflang="es" href="{{ es_url | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ en_url | absolute_url }}">
   <meta property="og:description" content="{{ desc }}">
   <meta property="og:image" content="{{ '/assets/images/vote-for-our-kids.png' | absolute_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,22 +28,25 @@
   <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  {% if s.announcement and s.announcement != "" %}
+  <a class="skip" href="#main">{{ t.skip }}</a>
+  {% if announcement and announcement != "" %}
   <div class="announce">
-    <div class="wrap"><a href="{% include link.html url=s.announcement_link %}">{{ s.announcement }} <span aria-hidden="true">→</span></a></div>
+    <div class="wrap"><a href="{% include link.html url=s.announcement_link %}">{{ announcement }} <span aria-hidden="true">→</span></a></div>
   </div>
   {% endif %}
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="{{ '/' | relative_url }}">
+      <a class="brand" href="{{ base | append: '/' | relative_url }}">
         {% if s.logo and s.logo != "" %}<img src="{{ s.logo | relative_url }}" alt="" class="brand-logo">{% else %}<img src="{{ '/assets/images/check-yellow.svg' | relative_url }}" alt="" class="brand-check">{% endif %}
-        <span class="brand-text"><span class="brand-yes">YES! Schools</span><span class="brand-name">{{ s.name }}</span></span>
+        <span class="brand-text"><span class="brand-yes">{{ t.brand_yes }}</span><span class="brand-name">{{ s.name }}</span></span>
       </a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav id="site-nav" class="site-nav" aria-label="Main">
+      {% if lang == "es" %}{% assign other_url = en_url %}{% assign other_lang = "en" %}{% else %}{% assign other_url = es_url %}{% assign other_lang = "es" %}{% endif %}
+      <a class="lang-switch" href="{{ other_url | relative_url }}" lang="{{ other_lang }}" hreflang="{{ other_lang }}">{{ t.other_lang_label }}</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">{{ t.menu }}</button>
+      <nav id="site-nav" class="site-nav" aria-label="{{ t.main_nav }}">
         {% for item in site.data.navigation %}
-          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}{% if item.url == "/donate/" %} class="nav-donate"{% endif %}>{{ item.title }}</a>
+          {%- if lang == "es" -%}{%- assign item_title = item.title_es | default: item.title -%}{%- else -%}{%- assign item_title = item.title -%}{%- endif -%}
+          <a href="{{ base | append: item.url | relative_url }}"{% if key == item.url %} aria-current="page"{% endif %}{% if item.url == "/donate/" %} class="nav-donate"{% endif %}>{{ item_title }}</a>
         {% endfor %}
       </nav>
     </div>
@@ -45,8 +59,8 @@
   <section class="vote-band">
     <div class="wrap vote-band-inner">
       <img src="{{ '/assets/images/check.svg' | relative_url }}" alt="" width="64" height="64">
-      <p><strong>Vote YES by {{ s.election_date }}.</strong> Every conversation counts.</p>
-      <a class="button dark" href="{{ '/get-involved/' | relative_url }}">Get involved</a>
+      <p><strong>{{ t.vote_yes_by }} {{ election_date }}.</strong> {{ t.every_conversation }}</p>
+      <a class="button dark" href="{{ base | append: '/get-involved/' | relative_url }}">{{ t.get_involved }}</a>
     </div>
   </section>
 
