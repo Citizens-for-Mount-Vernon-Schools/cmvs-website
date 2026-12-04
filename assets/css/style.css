@@ -231,10 +231,18 @@ h3 { font-size: 1.1rem; font-weight: 800; margin: 0 0 .25rem; }
 .one-pager-label { font-family: var(--head); font-weight: 800; text-transform: uppercase; letter-spacing: .06em; font-size: .8rem !important; color: var(--green); margin-bottom: 4px !important; }
 @media (max-width: 520px) { .one-pager { flex-direction: column; align-items: flex-start; } .one-pager-thumb { width: 120px; } }
 
-/* Bulldog flag art standing on the cost box */
-.cost-card { position: relative; margin-top: 170px; }
-.cost-dog { position: absolute; right: -6px; bottom: calc(100% - 4px); width: 185px; height: auto; }
-@media (max-width: 860px) { .home-grid aside { margin-top: 170px; } .cost-card { margin-top: 0; } .cost-dog { right: 8px; } }
+/* Bulldog flag art: beside the kid on Home, in the page header elsewhere */
+.hero-inner { grid-template-columns: minmax(0, 1fr) minmax(300px, 470px); }
+.hero-art { opacity: 1; display: flex; align-items: flex-end; }
+.hero-art img { width: auto; }
+.hero-art .kid { opacity: .55; width: 52%; }
+.hero-art .dog { width: 52%; margin-left: -4%; margin-bottom: 0; }
+@media (max-width: 760px) { .hero-art { max-width: 320px; } }
+.page-head { padding-bottom: 0; background: var(--green-dark); } /* darker green so the bulldog's flag stands out */
+.page-head-inner { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+.page-head-text { padding-bottom: 28px; }
+.page-head-dog { flex: none; width: 170px; height: auto; display: block; margin-top: -24px; }
+@media (max-width: 640px) { .page-head-dog { width: 110px; } }
 
 /* Designer gray (#7d7e81): card outlines */
 .build { outline-color: #7d7e81; }
