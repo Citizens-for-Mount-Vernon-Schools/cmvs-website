@@ -33,12 +33,12 @@ content:
     fields:
       - { name: layout, type: string, hidden: true, default: home }
       - { name: title, type: string, hidden: true, default: Home }
-      - { name: vote_badge, label: Black vote-by label, type: string, description: "For example: Vote by February 9, 2027" }
+      - { name: vote_badge, label: Vote-by label, type: string, description: "For example: Vote by February 9, 2027" }
       - { name: hero_kicker, label: Small line above the headline, type: string }
       - { name: hero_heading, label: Big headline, type: string, required: true }
       - { name: hero_text, label: Text under the headline, type: text }
-      - { name: button_text, label: Black button text, type: string, description: "Leave empty to hide the button" }
-      - { name: button_link, label: Black button link, type: string, description: "A page on this site like /get-involved/ or a full web address" }
+      - { name: button_text, label: Green button text, type: string, description: "Leave empty to hide the button" }
+      - { name: button_link, label: Green button link, type: string, description: "A page on this site like /get-involved/ or a full web address" }
       - { name: button2_text, label: White button text, type: string, description: "Leave empty to hide the button" }
       - { name: button2_link, label: White button link, type: string }
       - { name: builds_heading, label: Checklist heading, type: string }
@@ -118,7 +118,7 @@ content:
     fields:
       - { name: name, label: Group name, type: string, required: true }
       - { name: tagline, label: One-line description (shown in search results and link previews), type: string }
-      - { name: election_date, label: Election date, type: string, description: "Shown in the yellow Vote YES band at the bottom of every page" }
+      - { name: election_date, label: Election date, type: string, description: "Shown in the green Vote YES band at the bottom of every page" }
       - { name: email, label: Contact email, type: string }
       - { name: mailing_address, label: Mailing address, type: string }
       - { name: paid_for_by, label: Paid for by line, type: string, description: "Required on campaign materials. Keep this accurate." }
@@ -129,3 +129,6 @@ content:
       - { name: donate_goal, label: Fundraising goal, type: string, description: "For example: $16,000. Shown on the Donate page. Leave empty to hide." }
       - { name: facebook, label: Facebook page link, type: string }
       - { name: instagram, label: Instagram link, type: string }
+      - { name: announcement, label: Announcement bar, type: string, description: "Short note shown in a bar at the top of every page, like an upcoming parade. Leave empty to hide." }
+      - { name: announcement_link, label: Announcement bar link, type: string, description: "Where the announcement goes when clicked, like /events/" }
+      - { name: one_pager, label: One-pager PDF, type: file, description: "The printable campaign one-pager. Shown with a download button on the Home and Levy pages. Leave empty to hide." }

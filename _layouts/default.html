@@ -18,6 +18,11 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  {% if s.announcement and s.announcement != "" %}
+  <div class="announce">
+    <div class="wrap"><a href="{% include link.html url=s.announcement_link %}">{{ s.announcement }} <span aria-hidden="true">→</span></a></div>
+  </div>
+  {% endif %}
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="{{ '/' | relative_url }}">

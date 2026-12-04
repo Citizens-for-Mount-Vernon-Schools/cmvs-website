@@ -10,6 +10,8 @@ The Mount Vernon School District's Outdoor Athletic Advisory Committee studied o
 
 The Board found that improvements are needed to make students, staff and the community safer, increase opportunities for student athletics and activities, improve accessibility for all users, and increase community use of district facilities.
 
+{% include one-pager.html %}
+
 ## What it builds
 
 All improvements are at Mount Vernon High School:
