@@ -231,13 +231,10 @@ h3 { font-size: 1.1rem; font-weight: 800; margin: 0 0 .25rem; }
 .one-pager-label { font-family: var(--head); font-weight: 800; text-transform: uppercase; letter-spacing: .06em; font-size: .8rem !important; color: var(--green); margin-bottom: 4px !important; }
 @media (max-width: 520px) { .one-pager { flex-direction: column; align-items: flex-start; } .one-pager-thumb { width: 120px; } }
 
-/* Bulldog flag art: beside the kid on Home, in the page header elsewhere */
-.hero-inner { grid-template-columns: minmax(0, 1fr) minmax(300px, 470px); }
-.hero-art { opacity: 1; display: flex; align-items: flex-end; }
-.hero-art img { width: auto; }
-.hero-art .kid { opacity: .55; width: 52%; }
-.hero-art .dog { width: 52%; margin-left: -4%; margin-bottom: 0; }
-@media (max-width: 760px) { .hero-art { max-width: 320px; } }
+/* Bulldog flag art: on the cost box on Home, in the page header elsewhere */
+.cost-card { position: relative; margin-top: 170px; }
+.cost-dog { position: absolute; right: -6px; bottom: calc(100% - 4px); width: 185px; height: auto; }
+@media (max-width: 860px) { .home-grid aside { margin-top: 170px; } .cost-card { margin-top: 0; } .cost-dog { right: 8px; } }
 .page-head { padding-bottom: 0; background: var(--green-dark); } /* darker green so the bulldog's flag stands out */
 .page-head-inner { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
 .page-head-text { padding-bottom: 28px; }
@@ -249,3 +246,7 @@ h3 { font-size: 1.1rem; font-weight: 800; margin: 0 0 .25rem; }
 .card, .one-pager { border-color: #7d7e81; border-top-color: var(--yellow); }
 .hero .button.light { border-color: #7d7e81; }
 .event-mini li { border-bottom-color: #e4e5e6; }
+
+/* Designer gray (#7d7e81): the second button in a pair is solid gray */
+.button.light, .hero .button.light, .button.outline { background: #7d7e81; border-color: #7d7e81; color: var(--white); }
+.button.light:hover, .hero .button.light:hover, .button.outline:hover { background: #6a6b6e; border-color: #6a6b6e; color: var(--white); }
