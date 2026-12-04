@@ -2,6 +2,10 @@
 # Page text itself lives in the page files: English at the top level, Spanish in the es/ folder.
 en:
   html_lang: en
+  kid_image: /assets/images/vote-for-our-kids-green.png
+  dog_image: /assets/images/bulldog-cropped.svg
+  paid_for_prefix: ""
+  donate_button_note: ""
   brand_yes: "YES! Schools"
   skip: Skip to content
   menu: Menu
@@ -35,6 +39,10 @@ en:
   cost_dog_alt: "The Mount Vernon Bulldog holding a flag: Vote Yes Feb. 9th"
 es:
   html_lang: es
+  kid_image: /assets/images/vote-for-our-kids-green-es.png
+  dog_image: /assets/images/bulldog-cropped-es.svg
+  paid_for_prefix: "Paid for by / Pagado por"
+  donate_button_note: " — formulario en inglés"
   brand_yes: "YES! Schools"
   skip: Saltar al contenido
   menu: Menú
@@ -64,8 +72,8 @@ es:
   one_pager_text: Todo sobre el impuesto en una sola hoja, por ambos lados. Imprímala, désela a un vecino o póngala en su trabajo.
   one_pager_button: Descargar PDF
   one_pager_alt: "Portada de la hoja informativa de la Proposición 1: Equipos fuertes. Comunidad fuerte. Futuro fuerte."
-  hero_alt: "Dibujo de un niño sonriente con los brazos en alto: Vote For Our Kids (Vote por nuestros niños)"
-  cost_dog_alt: "El Bulldog de Mount Vernon con una bandera: Vote Yes Feb. 9th (Vote sí el 9 de febrero)"
+  hero_alt: "Dibujo de un niño sonriente con los brazos en alto: Vote por nuestros niños"
+  cost_dog_alt: "El Bulldog de Mount Vernon con una bandera: Vote sí, 9 de febrero"
   months: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]
   months_short: [ene, feb, mar, abr, may, jun, jul, ago, sep, oct, nov, dic]
   days: [domingo, lunes, martes, miércoles, jueves, viernes, sábado]

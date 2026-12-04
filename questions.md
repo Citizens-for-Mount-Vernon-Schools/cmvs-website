@@ -4,7 +4,7 @@ title: Questions & Answers
 intro: Straight answers to the questions we hear most.
 questions:
   - question: When is the election?
-    answer: The levy is on the **February 9, 2027** ballot. Washington votes by mail, so your ballot arrives at home a few weeks before. Return it by mail (no stamp needed) or in a county drop box by 8 p.m. on February 9.
+    answer: The levy is on the **February 9, 2027** ballot. Washington votes by mail, so your ballot arrives at home a few weeks before. If you return your ballot by mail, it must be postmarked on or before February 9, 2027. No stamp is needed. If you use an official ballot drop box, deposit your ballot before 8:00 p.m. that day.
   - question: How much will it cost me?
     answer: An estimated **28 cents per $1,000 of assessed value** for six years. On a $500,000 home, that's about $140 a year, or less than $12 a month. To estimate yours, divide your home's assessed value by 1,000 and multiply by $0.28.
   - question: Why spend on athletics when the district has cut staff and programs?

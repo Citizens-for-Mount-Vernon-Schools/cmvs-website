@@ -6,7 +6,7 @@ intro: Ayúdenos a recaudar $16,000 para aprobar la Proposición 1.
 
 ## A dónde va su dinero
 
-Citizens for Mount Vernon Schools es un comité de campaña de voluntarios. Cada dólar se usa para la campaña: letreros, correo, impresiones, publicidad y alcance comunitario, para que todos los votantes de Mount Vernon conozcan el impuesto antes del 9 de febrero.
+Citizens for Mount Vernon Schools es un comité de campaña de voluntarios. Cada dólar se usa para la campaña: letreros, correo, impresiones, publicidad y difusión comunitaria, para que todos los votantes de Mount Vernon conozcan el impuesto antes del 9 de febrero.
 
 **Su donación va al comité de campaña, no al Distrito Escolar de Mount Vernon.** Si los votantes lo aprueban, el impuesto en sí se paga con impuestos a la propiedad. Las contribuciones a un comité político no son deducibles de impuestos.
 

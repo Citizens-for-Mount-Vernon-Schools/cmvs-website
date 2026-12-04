@@ -15,7 +15,7 @@ layout: default
       </div>
     </div>
     <div class="hero-art">
-      <img src="{{ '/assets/images/vote-for-our-kids-green.png' | relative_url }}" alt="{{ t.hero_alt }}" width="410" height="515">
+      <img src="{{ t.kid_image | relative_url }}" alt="{{ t.hero_alt }}" width="410" height="515">
     </div>
   </div>
 </section>
@@ -47,7 +47,7 @@ layout: default
   <aside>
     {% if page.cost_figure %}
     <div class="cost-card">
-      <img class="cost-dog" src="{{ '/assets/images/bulldog-cropped.svg' | relative_url }}" alt="{{ t.cost_dog_alt }}" width="310" height="317">
+      <img class="cost-dog" src="{{ t.dog_image | relative_url }}" alt="{{ t.cost_dog_alt }}" width="310" height="317">
       <p class="cost-label">{{ page.cost_heading }}</p>
       <p class="cost-figure">{{ page.cost_figure }}</p>
       <p>{{ page.cost_text }}</p>
