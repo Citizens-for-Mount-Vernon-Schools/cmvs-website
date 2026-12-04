@@ -1,10 +1,10 @@
 ---
 layout: home
 title: Home
-hero_kicker: "Proposition 1: Mount Vernon School District Capital Levy"
-hero_heading: "YES! Schools"
+hero_kicker: "Proposition 1 · Mount Vernon School District Stadium & Fields Capital Levy"
+hero_heading: "Strong teams. Strong community. Strong future."
 hero_text: Covered stadium seating, accessible facilities and a lighted multipurpose field for Mount Vernon students and our whole community.
-vote_badge: Vote by February 9, 2027
+vote_badge: "Vote YES by February 9, 2027"
 button_text: Volunteer
 button_link: /get-involved/
 button2_text: Learn about the levy
