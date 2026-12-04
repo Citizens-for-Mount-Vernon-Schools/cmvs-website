@@ -11,6 +11,13 @@ url: "https://bulldog-strong.org"
 markdown: kramdown
 permalink: pretty
 
+# Spanish pages live in the es/ folder and show at /es/... (for example /es/the-levy/).
+defaults:
+  - scope: { path: "" }
+    values: { lang: en }
+  - scope: { path: "es" }
+    values: { lang: es }
+
 collections:
   events:
     output: false

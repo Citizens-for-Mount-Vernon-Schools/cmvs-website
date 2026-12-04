@@ -16,6 +16,8 @@ A simple static website built with [Jekyll](https://jekyllrb.com) and published 
 | Group name, election date, email, links, logo, "Paid for by" line | `_data/settings.yml` |
 | Menu | `_data/navigation.yml` |
 | Colors and styles | `assets/css/style.css` (colors at the top) |
+| Spanish pages (shown at /es/...) | `es/` folder, same file names as the English pages |
+| Menu, button and label words in English and Spanish | `_data/i18n.yml` |
 | Page templates | `_layouts/` |
 | Editor forms | `.pages.yml` |
 

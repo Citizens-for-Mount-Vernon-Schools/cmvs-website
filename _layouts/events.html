@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+{%- include lang.html -%}
 <header class="page-head">
   <div class="wrap page-head-inner">
     <div class="page-head-text">
@@ -13,25 +14,26 @@ layout: default
 <div class="wrap">
   {{ content }}
   {% assign events = site.events | sort: "date" %}
-  <h2>Upcoming</h2>
+  <h2>{{ t.upcoming }}</h2>
   <div class="event-list" data-events data-upcoming>
     {% for e in events %}
+      {%- include event-text.html e=e -%}
       <article class="event card" data-date="{{ e.date | date: '%Y-%m-%d' }}">
         <div class="event-date" aria-hidden="true">
-          <span class="m">{{ e.date | date: "%b" }}</span>
-          <span class="d">{{ e.date | date: "%-d" }}</span>
+          <span class="m">{% include date.html date=e.date format="month" %}</span>
+          <span class="d">{% include date.html date=e.date format="day" %}</span>
         </div>
         <div class="event-body">
-          <h3>{{ e.title }}</h3>
-          <p class="meta">{{ e.date | date: "%A, %B %-d, %Y" }}{% if e.time %} · {{ e.time }}{% endif %}{% if e.location %}<br>{{ e.location }}{% endif %}</p>
-          {{ e.content | markdownify }}
+          <h3>{{ ev_title }}</h3>
+          <p class="meta">{% include date.html date=e.date format="long" %}{% if ev_time %} · {{ ev_time }}{% endif %}{% if ev_location %}<br>{{ ev_location }}{% endif %}</p>
+          {{ ev_body | markdownify }}
         </div>
       </article>
     {% endfor %}
   </div>
-  <p class="empty" hidden>No events scheduled right now. Check back soon!</p>
+  <p class="empty" hidden>{{ t.no_events }}</p>
   <details class="past-events" hidden>
-    <summary>Past events</summary>
+    <summary>{{ t.past_events }}</summary>
     <div class="event-list" data-past></div>
   </details>
 </div>

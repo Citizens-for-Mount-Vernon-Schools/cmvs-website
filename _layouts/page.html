@@ -2,6 +2,9 @@
 layout: default
 ---
 {%- assign s = site.data.settings -%}
+{%- include lang.html -%}
+{%- assign donate_link = s.donate_link -%}
+{%- if lang == "es" and s.donate_link_es and s.donate_link_es != "" -%}{%- assign donate_link = s.donate_link_es -%}{%- endif -%}
 <header class="page-head">
   <div class="wrap page-head-inner">
     <div class="page-head-text">
@@ -12,38 +15,38 @@ layout: default
   </div>
 </header>
 <div class="wrap prose page-body">
-  {% if page.url == "/donate/" and s.donate_link != "" %}
-    <section class="donate-card" aria-label="Donate to the campaign">
+  {% if key == "/donate/" and donate_link != "" %}
+    <section class="donate-card" aria-label="{{ t.donate_label }}">
       {% if s.donate_goal != "" %}
-        <p class="donate-goal-label">Our campaign goal</p>
+        <p class="donate-goal-label">{{ t.donate_goal_label }}</p>
         <p class="donate-goal">{{ s.donate_goal }}</p>
       {% endif %}
       {% if s.donate_thermometer != "" %}
         <div class="zeffy-thermometer">
-          <iframe title="Fundraising progress powered by Zeffy"
+          <iframe title="{{ t.donate_progress_title }}"
                   src="{{ s.donate_thermometer }}"
                   loading="lazy"
                   allowtransparency="true"></iframe>
         </div>
       {% endif %}
-      <p>Give securely online in a couple of minutes.</p>
-      <a class="button dark" href="{{ s.donate_link }}" target="_blank" rel="noopener">Donate online</a>
+      <p>{{ t.donate_give }}</p>
+      <a class="button dark" href="{{ donate_link }}" target="_blank" rel="noopener">{{ t.donate_button }}</a>
     </section>
   {% endif %}
   {{ content }}
 
-  {% if page.url == "/get-involved/" %}
+  {% if key == "/get-involved/" %}
     <div class="actions">
-      {% if s.signup_link != "" %}<a class="button dark" href="{{ s.signup_link }}">Sign up to volunteer</a>{% endif %}
-      {% if s.email != "" %}<a class="button {% if s.signup_link != '' %}outline{% else %}dark{% endif %}" href="mailto:{{ s.email }}?subject=I%20want%20to%20help%20with%20the%20levy">Email us to help</a>{% endif %}
+      {% if s.signup_link != "" %}<a class="button dark" href="{{ s.signup_link }}">{{ t.signup_button }}</a>{% endif %}
+      {% if s.email != "" %}<a class="button {% if s.signup_link != '' %}outline{% else %}dark{% endif %}" href="mailto:{{ s.email }}?subject={{ t.email_help_subject | uri_escape }}">{{ t.email_help_button }}</a>{% endif %}
     </div>
   {% endif %}
 
 
-  {% if page.url == "/contact/" %}
+  {% if key == "/contact/" %}
     <div class="card contact-card">
-      {% if s.email != "" %}<p><strong>Email:</strong> <a href="mailto:{{ s.email }}">{{ s.email }}</a></p>{% endif %}
-      <p><strong>Mail:</strong> Citizens for Mount Vernon Schools, {{ s.mailing_address }}</p>
+      {% if s.email != "" %}<p><strong>{{ t.contact_email }}</strong> <a href="mailto:{{ s.email }}">{{ s.email }}</a></p>{% endif %}
+      <p><strong>{{ t.contact_mail }}</strong> Citizens for Mount Vernon Schools, {{ s.mailing_address }}</p>
       {% if s.facebook != "" %}<p><strong>Facebook:</strong> <a href="{{ s.facebook }}">{{ s.facebook }}</a></p>{% endif %}
       {% if s.instagram != "" %}<p><strong>Instagram:</strong> <a href="{{ s.instagram }}">{{ s.instagram }}</a></p>{% endif %}
     </div>

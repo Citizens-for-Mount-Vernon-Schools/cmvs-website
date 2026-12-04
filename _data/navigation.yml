@@ -1,14 +1,22 @@
+# title: menu label on English pages. title_es: menu label on Spanish pages (/es/...).
 - title: Home
+  title_es: Inicio
   url: /
 - title: The Levy
+  title_es: El impuesto
   url: /the-levy/
 - title: Q&A
+  title_es: Preguntas
   url: /questions/
 - title: Events
+  title_es: Eventos
   url: /events/
 - title: Get Involved
+  title_es: Participar
   url: /get-involved/
 - title: Donate
+  title_es: Donar
   url: /donate/
 - title: Contact
+  title_es: Contacto
   url: /contact/

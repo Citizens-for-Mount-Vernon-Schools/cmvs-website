@@ -1,0 +1,16 @@
+{%- comment -%}
+  Sets up language variables for the page:
+  lang (en or es), t (words for menus and buttons), base ("" or "/es"),
+  key (the page's English address, like /donate/), en_url and es_url (this page in each language).
+{%- endcomment -%}
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- if lang == "es" -%}
+  {%- assign base = "/es" -%}
+  {%- assign key = page.url | slice: 3, 500 -%}
+{%- else -%}
+  {%- assign base = "" -%}
+  {%- assign key = page.url -%}
+{%- endif -%}
+{%- assign en_url = key -%}
+{%- assign es_url = "/es" | append: key -%}

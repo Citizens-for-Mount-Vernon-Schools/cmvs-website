@@ -47,10 +47,14 @@ h3 { font-size: 1.1rem; font-weight: 800; margin: 0 0 .25rem; }
 .site-nav a[aria-current="page"] { color: var(--yellow); }
 .site-nav a.nav-donate { background: var(--yellow); color: var(--black); }
 .site-nav a.nav-donate:hover { filter: brightness(1.06); }
+.lang-switch { order: 2; color: var(--white); text-decoration: none; font-size: .85rem; font-weight: 700; padding: 5px 11px; border: 1px solid rgba(255,255,255,.55); border-radius: 999px; white-space: nowrap; }
+.lang-switch:hover { background: rgba(255,255,255,.12); }
+.site-nav { order: 1; }
 .nav-toggle { display: none; background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.5); border-radius: 6px; padding: 6px 12px; font: inherit; font-size: 1rem; }
 @media (max-width: 960px) {
   .brand { flex: 1 1 0; }
-  .nav-toggle { display: block; }
+  .nav-toggle { display: block; order: 2; }
+  .lang-switch { order: 1; }
   .site-nav { display: none; order: 3; width: 100%; flex-direction: column; padding-bottom: 8px; }
   .site-nav.open { display: flex; }
   .site-nav a.nav-donate { align-self: flex-start; }

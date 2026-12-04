@@ -1,0 +1,75 @@
+# Words used in the page templates (menus, buttons, labels), in English (en) and Spanish (es).
+# Page text itself lives in the page files: English at the top level, Spanish in the es/ folder.
+en:
+  html_lang: en
+  other_lang_label: Español
+  other_lang_name: Spanish
+  brand_yes: "YES! Schools"
+  skip: Skip to content
+  menu: Menu
+  main_nav: Main
+  vote_yes_by: Vote YES by
+  every_conversation: Every conversation counts.
+  get_involved: Get involved
+  upcoming_events: Upcoming events
+  upcoming: Upcoming
+  past_events: Past events
+  no_events: No events scheduled right now. Check back soon!
+  see_all_events: See all events →
+  faq_more: Have a question that isn't answered here?
+  faq_ask: Ask us.
+  donate_label: Donate to the campaign
+  donate_goal_label: Our campaign goal
+  donate_progress_title: Fundraising progress powered by Zeffy
+  donate_give: Give securely online in a couple of minutes.
+  donate_button: Donate online
+  signup_button: Sign up to volunteer
+  email_help_button: Email us to help
+  email_help_subject: I want to help with the levy
+  contact_email: "Email:"
+  contact_mail: "Mail:"
+  one_pager_label: Print & share
+  one_pager_heading: The Prop. 1 one-pager
+  one_pager_text: Everything about the levy on one sheet, front and back. Print it, hand it to a neighbor or post it at work.
+  one_pager_button: Download PDF
+  one_pager_alt: "Front page of the Proposition 1 one-pager: Strong teams. Strong community. Strong future."
+  hero_alt: "Hand-drawn smiling kid with arms raised: Vote For Our Kids"
+  cost_dog_alt: "The Mount Vernon Bulldog holding a flag: Vote Yes Feb. 9th"
+es:
+  html_lang: es
+  other_lang_label: English
+  other_lang_name: English
+  brand_yes: "YES! Schools"
+  skip: Saltar al contenido
+  menu: Menú
+  main_nav: Principal
+  vote_yes_by: Vote SÍ a más tardar el
+  every_conversation: Cada conversación cuenta.
+  get_involved: Participe
+  upcoming_events: Próximos eventos
+  upcoming: Próximamente
+  past_events: Eventos pasados
+  no_events: No hay eventos programados por ahora. ¡Vuelva pronto!
+  see_all_events: Ver todos los eventos →
+  faq_more: ¿Tiene una pregunta que no aparece aquí?
+  faq_ask: Pregúntenos.
+  donate_label: Done a la campaña
+  donate_goal_label: Nuestra meta de campaña
+  donate_progress_title: Progreso de la recaudación, con tecnología de Zeffy
+  donate_give: Done en línea de forma segura en un par de minutos.
+  donate_button: Donar en línea
+  signup_button: Inscribirse como voluntario
+  email_help_button: Escríbanos para ayudar
+  email_help_subject: Quiero ayudar con el impuesto (levy)
+  contact_email: "Correo electrónico:"
+  contact_mail: "Correo postal:"
+  one_pager_label: Imprima y comparta
+  one_pager_heading: La hoja informativa de la Prop. 1
+  one_pager_text: Todo sobre el impuesto en una sola hoja, por ambos lados. Imprímala, désela a un vecino o póngala en su trabajo.
+  one_pager_button: Descargar PDF
+  one_pager_alt: "Portada de la hoja informativa de la Proposición 1: Equipos fuertes. Comunidad fuerte. Futuro fuerte."
+  hero_alt: "Dibujo de un niño sonriente con los brazos en alto: Vote For Our Kids (Vote por nuestros niños)"
+  cost_dog_alt: "El Bulldog de Mount Vernon con una bandera: Vote Yes Feb. 9th (Vote sí el 9 de febrero)"
+  months: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]
+  months_short: [ene, feb, mar, abr, may, jun, jul, ago, sep, oct, nov, dic]
+  days: [domingo, lunes, martes, miércoles, jueves, viernes, sábado]

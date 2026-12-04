@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+{%- include lang.html -%}
 <header class="page-head">
   <div class="wrap page-head-inner">
     <div class="page-head-text">
@@ -20,5 +21,5 @@ layout: default
       </details>
     {% endfor %}
   </div>
-  <p>Have a question that isn't answered here? <a href="{{ '/contact/' | relative_url }}">Ask us.</a></p>
+  <p>{{ t.faq_more }} <a href="{{ base | append: '/contact/' | relative_url }}">{{ t.faq_ask }}</a></p>
 </div>

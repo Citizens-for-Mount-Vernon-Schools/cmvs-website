@@ -35,6 +35,15 @@ Click **Q&A page**. Each question has a question line and an answer box. Click *
 
 Click **Site settings**. Here you can change the election date, the contact email, Facebook and Instagram links, the volunteer sign-up form link, the donation link and the logo. These show up across the whole site. If you leave a link empty, its button is hidden.
 
+## The Spanish site
+
+The site has a Spanish version at **bulldog-strong.org/es/**. Every page has an **Español** / **English** button in the top bar that switches to the same page in the other language.
+
+- **Spanish page text:** the menu items that start with **Español:** (for example **Español: The Levy page**). When you change a fact on an English page, change it on the Spanish page too.
+- **Events:** each event has optional Spanish fields (name, time, location, details). If you leave them empty, the Spanish site shows the English text.
+- **Site settings:** the Spanish election date, description, announcement and one-pager PDF are there too.
+- Have a fluent Spanish speaker check new Spanish text before you save it, especially anything about taxes, costs or voting.
+
 ## Adding photos
 
 In any photo field or in the text toolbar, click the image button, then **Upload**. Keep photos under about 2 MB. Photos from a phone are often bigger, so text them to yourself or use a free resizer first.
