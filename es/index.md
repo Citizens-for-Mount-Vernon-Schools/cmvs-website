@@ -20,7 +20,7 @@ builds:
   - title: Almacenamiento y taquilla
     text: Espacio de almacenamiento adecuado para los equipos y programas, además de una taquilla para los días de partido.
   - title: Campo de césped artificial para todo clima
-    text: El campo multiusos con césped artificial para béisbol, sóftbol, fútbol, la banda y la comunidad.
+    text: Instalación de césped artificial en el campo multiusos para béisbol, sóftbol, fútbol, presentaciones de la banda y actividades comunitarias.
   - title: Iluminación del campo y del estadio
     text: Nueva iluminación en el campo multiusos y luces mejoradas en el estadio para partidos y eventos.
 cost_heading: Lo que cuesta

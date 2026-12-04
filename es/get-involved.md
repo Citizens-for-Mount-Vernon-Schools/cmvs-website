@@ -18,4 +18,4 @@ Muchos votantes todavía no han oído hablar del impuesto. Algunos tienen pregun
 
 ## Inscríbase
 
-Díganos cómo le gustaría ayudar y le pondremos en contacto.
+Díganos cómo le gustaría ayudar y le ayudaremos a encontrar una forma de participar.

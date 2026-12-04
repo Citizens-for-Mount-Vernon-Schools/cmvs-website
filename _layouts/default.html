@@ -81,7 +81,7 @@
         {% if s.instagram != "" %}<a href="{{ s.instagram }}">Instagram</a>{% endif %}
       </div>
     </div>
-    <div class="wrap paid-for"><p>{{ s.paid_for_by }}</p></div>
+    <div class="wrap paid-for"><p>{% if t.paid_for_prefix != "" %}{{ s.paid_for_by | replace_first: "Paid for by", t.paid_for_prefix }}{% else %}{{ s.paid_for_by }}{% endif %}</p></div>
   </footer>
   <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
 </body>

@@ -4,7 +4,7 @@ title: Preguntas y respuestas
 intro: Respuestas claras a las preguntas que más escuchamos.
 questions:
   - question: ¿Cuándo es la elección?
-    answer: El impuesto está en la boleta del **9 de febrero de 2027**. En Washington se vota por correo, así que su boleta llegará a su casa unas semanas antes. Devuélvala por correo (no necesita estampilla) o en un buzón electoral del condado antes de las 8 p.m. del 9 de febrero.
+    answer: El impuesto está en la boleta del **9 de febrero de 2027**. En Washington se vota por correo, así que su boleta llegará a su casa unas semanas antes. Si devuelve su boleta por correo, el matasellos debe tener fecha del 9 de febrero de 2027 o anterior. No necesita estampilla. Si usa un buzón electoral oficial, deposítela antes de las 8:00 p.m. de ese día.
   - question: ¿Cuánto me costará?
     answer: Se estiman **28 centavos por cada $1,000 del valor tasado** durante seis años. Para una vivienda de $500,000, eso es unos $140 al año, o menos de $12 al mes. Para calcular su costo, divida el valor tasado de su vivienda entre 1,000 y multiplíquelo por $0.28.
   - question: ¿Por qué gastar en deportes cuando el distrito ha recortado personal y programas?
