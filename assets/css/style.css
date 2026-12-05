@@ -1,22 +1,23 @@
 /* YES! Schools campaign colors. Change these to restyle the whole site.
-   Designer's palette: #076735 and #0f4420 (greens), #7d7e81 and #aeb8bb (grays), #e4e5e6 (light gray). */
+   Designer's palette: #076735 and #0f4420 (greens), #7d7e81 and #aeb8bb (grays), #e4e5e6 (light gray).
+   Accent: spring lime #a5d03a. */
 :root {
-  --accent: #f6bd2b;      /* Highlight color: buttons, underlines, badges, the vote band */
-  --accent-soft: #fff4d6; /* Pale tint of the highlight color */
-  --on-accent: #111111;   /* Text on the highlight color */
+  --accent: #a5d03a;      /* Spring lime. Highlight color: buttons, underlines, badges, the vote band */
+  --accent-soft: #eef7d6; /* Pale tint of the highlight color */
+  --on-accent: #0f4420;   /* Text on the highlight color */
   --black: #111111;
   --ink: #1c1c1c;
   --muted: #555555;
   --white: #ffffff;
-  --border: #d3e3d8;
+  --border: #d9dcdd;
   --green: #076735;       /* Designer: background / graphic green */
   --green-dark: #0f4420;  /* Designer: background / headline green */
-  --green-soft: #e9f2ec;
+  --green-soft: #eef0f0;  /* Light gray tint (was mint) */
   --gray: #7d7e81;        /* Designer gray */
   --gray-dark: #6a6b6e;
   --silver: #aeb8bb;      /* Designer: bulldog gray */
   --gray-light: #e4e5e6;  /* Designer light gray */
-  --hero-bg: var(--green-soft);
+  --hero-bg: #eef0f0;
   --radius: 8px;
   --max: 1120px;
   --head: "Montserrat", "Arial Black", system-ui, sans-serif;
